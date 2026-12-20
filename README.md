@@ -23,11 +23,19 @@ I enjoy programming, messing with Linux, running my own servers, and experimenti
 
 ### ~/projects
 
-| Project | Description |
+| Project | What it is |
 | :--- | :--- |
-| [**SoftLocked**](https://softlockedlive.com) | My corner of the internet. Games, projects, experiments, and whatever else I feel like making. |
-| [**LiftFlow**](https://github.com/SoftLockedLive/LiftFlow) | A workout tracking and planning app. |
-| **Home Lab** | Self-hosting services, managing a Linux server, and learning as I go. |
+| [**Ghostcard**](https://ghostcard.softlockedlive.com) | A lifting log where your last session is the ghost you try to beat. |
+| [**GospelLabs**](https://github.com/SoftLockedLive/GospelLabs) | Scripture study: pick a question, follow the sources, keep what you find. |
+| [**Delilah**](https://github.com/SoftLockedLive/delilah) | A voice assistant that runs on your own Linux PC and talks back. |
+| **After Hours** | A horror game in Godot, based on a true story. In progress. |
+| [**Strips**](https://github.com/SoftLockedLive/strips-beat-maker) | A simple beat maker in the browser, made for a friend. |
+| [**Function**](https://github.com/SoftLockedLive/function) | Plans a night out: something to do, somewhere to eat, a way to end it. |
+| [**Every Run**](https://ski.softlockedlive.com) | A plan to ski every run at Bogus Basin in one day. Works offline. |
+| [**Walk to Bethlehem**](https://github.com/SoftLockedLive/walk-to-bethlehem) | 90 miles through Luke in 24 days, as a walking challenge. |
+| [**LiftFlow**](https://github.com/SoftLockedLive/LiftFlow) | My first workout tracker. |
+| [**SoftLocked UI**](https://github.com/SoftLockedLive/softlocked-ui) | The shared feel for all my apps. |
+| **Atlas** | My home server. Everything above is self-hosted on it. |
 
 ### ~/toolbox
 
@@ -43,14 +51,15 @@ I enjoy programming, messing with Linux, running my own servers, and experimenti
 ![Git](https://img.shields.io/badge/Git-11151B?style=flat-square&logo=git&logoColor=38D9E6)
 ![Docker](https://img.shields.io/badge/Docker-11151B?style=flat-square&logo=docker&logoColor=38D9E6)
 ![Next.js](https://img.shields.io/badge/Next.js-11151B?style=flat-square&logo=nextdotjs&logoColor=38D9E6)
+![Godot](https://img.shields.io/badge/Godot-11151B?style=flat-square&logo=godotengine&logoColor=38D9E6)
 ![VS Code](https://img.shields.io/badge/VS_Code-11151B?style=flat-square&logo=visualstudiocode&logoColor=38D9E6)
 
 ### ~/currently
 
-- Building out [softlockedlive.com](https://softlockedlive.com)
-- Working on [LiftFlow](https://github.com/SoftLockedLive/LiftFlow)
-- Experimenting with Linux, servers, and self-hosted services
-- Learning more about physics, math, and software development
+- Making [After Hours](https://softlockedlive.com/projects/), a horror game in Godot
+- Building [Ghostcard](https://ghostcard.softlockedlive.com) and [GospelLabs](https://gospellabs.softlockedlive.com)
+- Coding a tiny GPT from scratch to learn how AI works
+- Running everything on my own server
 
 ### ~/activity
 
