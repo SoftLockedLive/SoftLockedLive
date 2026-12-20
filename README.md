@@ -28,7 +28,7 @@ I enjoy programming, messing with Linux, running my own servers, and experimenti
 | [**Ghostcard**](https://ghostcard.softlockedlive.com) | A lifting log where your last session is the ghost you try to beat. |
 | [**GospelLabs**](https://github.com/SoftLockedLive/GospelLabs) | Scripture study: pick a question, follow the sources, keep what you find. |
 | [**Delilah**](https://github.com/SoftLockedLive/delilah) | A voice assistant that runs on your own Linux PC and talks back. |
-| **After Hours** | A horror game in Godot, based on a true story. In progress. |
+| **After Hours** | A horror game in Godot about two closing shifts that go wrong. In progress. |
 | [**Strips**](https://github.com/SoftLockedLive/strips-beat-maker) | A simple beat maker in the browser, made for a friend. |
 | [**Function**](https://github.com/SoftLockedLive/function) | Plans a night out: something to do, somewhere to eat, a way to end it. |
 | [**Every Run**](https://ski.softlockedlive.com) | A plan to ski every run at Bogus Basin in one day. Works offline. |
